@@ -20,7 +20,7 @@ sessionKey = [string]
 
 ##Response
 ###Success:
-```json
+```
 {
     "id": 0,
     "name": John Appleseed,
@@ -41,7 +41,7 @@ sessionKey = [string]
         { "id": 4 }, 
         { "id": 8 }
     ],
-    "facebookUser": john_appleseed_facebook_9,
+    "facebookUser": johnappleseed_facebook_9,
     "snapchatUser": john_snapchat,
     "instagramUser": john_instagram,
     "twitterUser": john_twitter,
@@ -51,7 +51,7 @@ sessionKey = [string]
 }
 ```
 ###Failure/Error:
-```json
+```
 {
     "error": [error message]
 }
