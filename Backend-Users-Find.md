@@ -1,6 +1,4 @@
 # Find User (1.0)
-
-## Url
 ```
 /users
 ```
