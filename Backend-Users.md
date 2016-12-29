@@ -21,7 +21,7 @@ sessionKey = [string]
 ##Response
 ###Success:
 ```
-{
+json {
     "id": 0,
     "name": John Appleseed,
     "bio": Information about the user,
@@ -52,7 +52,7 @@ sessionKey = [string]
 ```
 ###Failure/Error:
 ```
-{
+json {
     "error": [error message]
 }
 ```
