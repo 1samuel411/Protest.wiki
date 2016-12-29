@@ -17,3 +17,42 @@ id = [integer]
 ```
 sessionKey = [string]
 ```
+
+##Response
+###Success:
+```json
+{
+    "id": 0,
+    "name": John Appleseed,
+    "bio": Information about the user,
+    "protestsAttended": [ 
+        { "id": 2 }, 
+        { "id": 5 }
+    ],
+    "protestsCreated": [ 
+        { "id": 1 }, 
+        { "id": 2 }
+    ],
+    "followers": [ 
+        { "id": 0 }, 
+        { "id": 9 }
+    ],
+    "following": [ 
+        { "id": 4 }, 
+        { "id": 8 }
+    ],
+    "facebookUser": john_appleseed_facebook_9,
+    "snapchatUser": john_snapchat,
+    "instagramUser": john_instagram,
+    "twitterUser": john_twitter,
+    "notifyLikesComments": false,
+    "notifyFollowers": true,
+    "notifyFollowing": true
+}
+```
+###Failure/Error:
+```json
+{
+    "error": [error message]
+}
+```
