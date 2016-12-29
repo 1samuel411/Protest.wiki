@@ -1,4 +1,4 @@
-# Find User V(1.0)
+# Find User 
 ```
 /users
 ```
