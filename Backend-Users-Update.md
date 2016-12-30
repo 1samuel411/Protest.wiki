@@ -25,7 +25,7 @@ notifyLikesComments = [bool]
 notifyFollowers = [bool]
 notifyFollowing = [bool]
 ```
-* _sessionToken is required to authorize the Update and find the User. _
+* _sessionToken is required to authorize the Update and find the User._
 _Please see the Authentication Wiki page for more information_
 
 * _profilePicture is a string that contains a link to a 128x128 icon_
