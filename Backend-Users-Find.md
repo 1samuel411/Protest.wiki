@@ -23,7 +23,7 @@ _sessionToken is optional and is used to find a user by their key and to make an
 /User/Find?index=0
 ```
 ```
-/User/Find?sessionKey=abcdefg
+/User/Find?sessionToken=abcdefg
 ```
 ###Success:
 ```
