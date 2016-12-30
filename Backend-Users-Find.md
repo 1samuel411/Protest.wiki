@@ -15,7 +15,7 @@ index = [integer]
 ```
 sessionToken = [string]
 ```
-_sessionToken is optional and is used to find a user by their key and to make any POST requests_
+*_sessionToken is optional and is used to find a user by their key and to make any POST requests_
 
 ##Response
 ###Example
