@@ -1,6 +1,6 @@
 # Find User 
 ```
-/users
+/User/Find
 ```
 
 ## Request Types
