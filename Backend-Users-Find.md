@@ -15,8 +15,11 @@ index = [integer]
 ```
 sessionKey = [string]
 ```
+_Session key is optional to find a user by their key and to make any POST requests_
 
 ##Response
+###Example
+    /User/Find?index=0
 ###Success:
 ```
 json {
