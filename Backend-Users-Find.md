@@ -67,5 +67,17 @@ json {
 }
 ```
 
+##Errors
+Possible errors include,
+```
+Index does not exist
+```
+```
+Index could not be parsed into a string
+```
+```
+SessionToken does not exist
+```
+
 ##Notes
 12/29/16: No notes.
