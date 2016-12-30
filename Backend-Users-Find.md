@@ -29,9 +29,10 @@ _Session key is optional to find a user by their key and to make any POST reques
 ```
 json {
     "index": 0,
-    "sessionToken": _hidden_,
-    "facebookUserToken": _hidden_,
-    "googleUserToken": _hidden_,
+    "sessionToken": hidden,
+    "facebookUserToken": hidden,
+    "googleUserToken": hidden,
+    "email": hidden,
     "name": John Appleseed,
     "bio": Information about the user,
     "protestsAttended": [ 
