@@ -13,7 +13,7 @@ sessionToken = [string]
 ```
 ### Optional:
 ```
-profilePicture = [string:url to icon 128x128]
+profilePicture = [string]
 email = [string]
 name = [string]
 bio = [string]
@@ -25,8 +25,10 @@ notifyLikesComments = [bool]
 notifyFollowers = [bool]
 notifyFollowing = [bool]
 ```
-_sessionToken is required to authorize the Update and find the User_
-_Please see the Authentication Wiki page_
+* _sessionToken is required to authorize the Update and find the User_
+_Please see the Authentication Wiki page for more information_
+
+* _profilePicture is a string that contains a link to a 128x128 icon_
 
 ##Response
 ###Example
