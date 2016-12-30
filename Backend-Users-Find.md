@@ -84,7 +84,7 @@ _No user with the provided *sessionToken* could be found_
 ```
 Invalid request
 ```
-_No *index* or *sessionToken* could be found_
+_No *index* or *sessionToken* input could be found_
 
 ##Notes
 12/29/16: No notes.
