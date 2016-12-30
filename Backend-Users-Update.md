@@ -1,0 +1,58 @@
+# Update User 
+```
+/User/Update
+```
+
+## Request Types
+**POST**
+
+## Parameters
+### Required: 
+```
+index = [integer]
+sessionToken = [string]
+```
+_sessionToken is required to authorize the Update_
+
+##Response
+###Example
+```
+/User/Update?index=0
+```
+```
+/User/Update?sessionToken=abcdefg
+```
+###Success:
+```
+json {
+    "success": "Successfully update the user"
+}
+```
+###Failure/Error:
+```
+json {
+    "error": [error message]
+}
+```
+
+##Errors
+Possible errors include,
+```
+Index does not exist
+```
+_No user with the provided *index* could be found_
+```
+Index could not be parsed into a string
+```
+_*index* is not provided as an integer_
+```
+SessionToken does not exist
+```
+_No user with the provided *sessionToken* could be found_
+```
+Invalid request
+```
+_No *index* or *sessionToken* input could be found_
+
+##Notes
+12/30/16: No notes.
