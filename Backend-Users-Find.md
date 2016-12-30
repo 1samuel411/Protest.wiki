@@ -9,7 +9,7 @@
 ## Parameters
 ### Required: 
 ```
-id = [integer]
+index = [integer]
 ```
 ### Optional:
 ```
