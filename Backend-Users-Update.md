@@ -9,10 +9,24 @@
 ## Parameters
 ### Required: 
 ```
-index = [integer]
 sessionToken = [string]
 ```
-_sessionToken is required to authorize the Update_
+### Optional:
+```
+profilePicture = [string:url to icon 128x128]
+email = [string]
+name = [string]
+bio = [string]
+snapchatUser = [string]
+facebookUser = [string]
+instagramUser = [string]
+twitterUser = [string]
+notifyLikesComments = [bool]
+notifyFollowers = [bool]
+notifyFollowing = [bool]
+```
+_sessionToken is required to authorize the Update and find the User_
+_Please see the Authentication Wiki page_
 
 ##Response
 ###Example
