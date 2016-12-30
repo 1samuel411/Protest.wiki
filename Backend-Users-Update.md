@@ -54,21 +54,13 @@ json {
 ##Errors
 Possible errors include,
 ```
-Index does not exist
-```
-_No user with the provided *index* could be found_
-```
-Index could not be parsed into a string
-```
-_*index* is not provided as an integer_
-```
 SessionToken does not exist
 ```
 _No user with the provided *sessionToken* could be found_
 ```
 Invalid request
 ```
-_No *index* or *sessionToken* input could be found_
+_None of the parameters could be found_
 
 ##Notes
 12/30/16: No notes.
