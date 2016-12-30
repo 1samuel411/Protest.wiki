@@ -19,7 +19,12 @@ _Session key is optional to find a user by their key and to make any POST reques
 
 ##Response
 ###Example
-    /User/Find?index=0
+```
+/User/Find?index=0
+```
+```
+/User/Find?sessionKey=abcdefg
+```
 ###Success:
 ```
 json {
