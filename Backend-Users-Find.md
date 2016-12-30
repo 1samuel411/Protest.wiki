@@ -6,7 +6,7 @@
 ## Request Types
 **GET**
 
-## Paramaters
+## Parameters
 ### Required: 
 ```
 id = [integer]
