@@ -61,6 +61,10 @@ _No user with the provided *sessionToken* could be found_
 Invalid request
 ```
 _None of the parameters could be found_
+```
+No values set
+```
+_No values of the optional values have been set_
 
 ##Notes
 12/30/16: No notes.
