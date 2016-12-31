@@ -56,5 +56,9 @@ _The provided sessionToken exists_
 Invalid request
 ```
 _Information is not provided correctly_
+```
+SessionToken could not be validated
+```
+_The provided sessionToken could not be validated_
 ##Notes
 12/30/16: No notes.
