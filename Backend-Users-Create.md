@@ -38,6 +38,7 @@ json {
     "index": "1"
 }
 ```
+_index represents the index of the created user_
 ###Failure/Error:
 ```
 json {
