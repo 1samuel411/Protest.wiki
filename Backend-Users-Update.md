@@ -41,7 +41,7 @@ _Please see the Authentication Wiki page for more information_
 ###Success:
 ```
 json {
-    "success": "Successfully update the user"
+    "success": "Successfully updated the user"
 }
 ```
 ###Failure/Error:
