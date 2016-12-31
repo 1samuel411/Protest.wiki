@@ -9,6 +9,7 @@
 ## Parameters
 ### Required: 
 ```
+sessionToken = [string]
 profilePicture = [string]
 name = [string]
 email = [string]
