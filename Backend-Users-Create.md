@@ -20,7 +20,7 @@ facebookSessionToken = [string]
 googleSessionToken = [string]
 facebookUser = [string]
 ```
-* _sessionToken is generated from facebookSessionToken or googleSessionToken._
+* _sessionToken should be either Facebook's generated sessionToken or Google's_
 _Please see the Authentication Wiki page for more information_
 * _Either facebookSessionToken or googleSessionToken MUST be provided to be used for future authentication._
 * _profilePicture is a string that contains a link to a 128x128 icon_
