@@ -23,7 +23,7 @@ facebookUser = [string]
 ```
 * _sessionToken is required to identify the user._
 _Please see the Authentication Wiki page for more information_
-
+* _Either facebookSessionToken or googleSessionToken MUST be provided to be used for future authentication._
 * _profilePicture is a string that contains a link to a 128x128 icon_
 
 ##Response
