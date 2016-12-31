@@ -1,0 +1,59 @@
+# Create User 
+```
+/User/Create
+```
+
+## Request Types
+**POST**
+
+## Parameters
+### Required: 
+```
+sessionToken = [string]
+profilePicture = [string]
+name = [string]
+email = [string]
+bio = [string]
+```
+### Optional:
+```
+facebookSessionToken = [string]
+googleSessionToken = [string]
+facebookUser = [string]
+```
+* _sessionToken is required to identify the user._
+_Please see the Authentication Wiki page for more information_
+
+* _profilePicture is a string that contains a link to a 128x128 icon_
+
+##Response
+###Example
+```
+/User/Create?sessionToken=abc&profilePicture=http://ima.ge/128x128&email=protest@change.com&name=Sam&bio=hello&facebookSessionToken=abcd
+```
+###Success:
+```
+json {
+    "success": "Successfully created the user",
+    "index": "1"
+}
+```
+###Failure/Error:
+```
+json {
+    "error": [error message]
+}
+```
+
+##Errors
+Possible errors include,
+```
+SessionToken already exists
+```
+_The provided sessionToken exists_
+```
+Invalid request
+```
+_Information is not provided correctly_
+##Notes
+12/30/16: No notes.
