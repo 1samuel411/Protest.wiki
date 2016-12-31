@@ -33,10 +33,7 @@ _Please see the Authentication Wiki page for more information_
 ##Response
 ###Example
 ```
-/User/Update?index=0
-```
-```
-/User/Update?sessionToken=abcdefg
+/User/Update?sessionToken=abcdefg&name=Sam
 ```
 ###Success:
 ```
