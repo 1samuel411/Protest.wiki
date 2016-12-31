@@ -22,7 +22,7 @@ facebookSessionToken = [string]
 googleSessionToken = [string]
 facebookUser = [string]
 ```
-* _lastLogin_ should be the login type. For example, "facebook", or "google"
+* _lastLogin should be the login type. For example, "facebook", or "google"_
 * _sessionToken should be either Facebook's generated sessionToken or Google's_
 _Please see the Authentication Wiki page for more information_
 * _Either facebookSessionToken or googleSessionToken MUST be provided to be used for future authentication._
