@@ -38,8 +38,8 @@ json {
     "index": "1"
 }
 ```
-_index represents the index of the created user_
-_This response will only be shown if a new user was created_
+* _index represents the index of the created user_
+* _This response will only be shown if a new user was created_
 ```
 json {
     "success": "Successfully authenticated the user",
