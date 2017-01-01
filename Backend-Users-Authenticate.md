@@ -4,7 +4,7 @@
 ```
 
 ## Request Types
-**POST** | **GET**
+**POST**
 
 ## Parameters
 ### Required: 
