@@ -17,19 +17,19 @@ bio = [string]
 ```
 ### Optional:
 ```
-facebookSessionToken = [string]
-googleSessionToken = [string]
+facebookUserToken = [string]
+googleUserToken = [string]
 facebookUser = [string]
 ```
 * _sessionToken should be either Facebook's generated sessionToken or Google's_
 _Please see the Authentication Wiki page for more information_
-* _Either facebookSessionToken or googleSessionToken MUST be provided to be used for future authentication._
+* _Either facebookUserToken or googleUserToken MUST be provided to be used for future authentication._
 * _profilePicture is a string that contains a link to a 128x128 icon_
 
 ##Response
 ###Example
 ```
-/User/Create?sessionToken=abc&profilePicture=http://ima.ge/128x128&email=protest@change.com&name=Sam&bio=hello&facebookSessionToken=abcd
+/User/Create?sessionToken=abc&profilePicture=http://ima.ge/128x128&email=protest@change.com&name=Sam&bio=hello&facebookUserToken=abcd
 ```
 ###Success:
 ```
