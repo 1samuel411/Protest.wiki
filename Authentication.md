@@ -11,14 +11,14 @@ Upon logging in a _sessionToken_ is generated from either Facebook or Google. Th
 
 The _sessionToken_ is used to validate the user and is checked against Facebook or Google's server.
 
-###FacebookSessionToken
-The _facebookSessionToken_ is used along side with the _sessionToken_ to authenticate the user. Using their API we can check if the _sessionToken_ matches with the _facebookSessionToken_ (user id) for our application.
+###FacebookUserToken
+The _facebookUserToken_ is used along side with the _sessionToken_ to authenticate the user. Using their API we can check if the _sessionToken_ matches with the _facebookUserToken_ (user id) for our application.
 
-###GoogleSessionToken
+###GoogleUserToken
 _Google is currently still WIP and I have to still do more research to understand how they work but I'm assuming it is similar, if not the same, as Facebook's_
 
 ###Logging in with saved credentials
 The credentials saved on the user's device is the _sessionToken_. When the Authenticate function is called in the backend a new _sessionToken_ is generated and refreshes the expiration date for it from the 3rd party authentication service (Facebook or Google). The new _sessionToken_ is then returned and saved again on the User's device.
 
-##What if a User manages to get the User ID (_facebookSessionToken_ or _facebookSessionToken_) for a specific user, could they then act as that user?
+##What if a User manages to get the User ID (_facebookUserToken_ or _facebookUserToken_) for a specific user, could they then act as that user?
 No, the _sessionToken_ will be used for authentication and it changes upon login as well. 
