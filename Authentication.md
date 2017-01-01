@@ -3,7 +3,7 @@
 ##Vocabulary
 * _sessionToken is used for authentication and is always changed upon login_
 * _facebookUserToken is an id that is static and unique from facebook_
-* _googleUserToken similar to the facebookSessionToken however this is a userId given to us from google_
+* _googleUserToken similar to the facebookUserToken however this is a userId given to us from google_
 
 ##How it works
 ###SessionToken
