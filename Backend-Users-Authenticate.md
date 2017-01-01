@@ -17,8 +17,8 @@ email = [string]
 ### Optional:
 ```
 bio = [string]
-facebookUserToken = [string]
-googleUserToken = [string]
+facebookUserToken = [string] (REQUIRED or googleUserToken)
+googleUserToken = [string] (REQUIRED or facebookUserToken)
 facebookUser = [string]
 ```
 * _sessionToken should be either Facebook's generated sessionToken or Google's_
