@@ -10,12 +10,10 @@
 ### Required: 
 ```
 index = [integer]
-```
-### Optional:
-```
+OR
 sessionToken = [string]
 ```
-*_sessionToken is optional and is used to find a user by their key and to make any POST requests_
+*_sessionToken is is used to find a user by their key and to make any POST requests. Data about their userTokens will not be hidden_
 
 ##Response
 ###Example
