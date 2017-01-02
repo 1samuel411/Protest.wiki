@@ -10,18 +10,12 @@
 ### Required: 
 ```
 index = [integer[]]
-OR
-sessionToken = [string[]]
 ```
-*_sessionToken is is used to find a user by their key and to make any POST requests. Data about their userTokens will not be hidden_
 
 ##Response
 ###Example
 ```
 /User/Find?index=0
-```
-```
-/User/Find?sessionToken=abcdefg,hijklmno,pqrstuvwxyz
 ```
 ###Success:
 ```
@@ -83,10 +77,6 @@ _No users with the provided *index* could be found_
 Index could not be parsed into a string
 ```
 _*index* is not provided as an integer_
-```
-SessionToken does not exist
-```
-_No user with the provided *sessionToken* could be found_
 ```
 Invalid request
 ```
