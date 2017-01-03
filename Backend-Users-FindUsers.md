@@ -10,12 +10,17 @@
 ### Required: 
 ```
 index = [integer[]]
+OR
+name = [string]
 ```
 
 ##Response
 ###Example
 ```
 /User/Find?index=0
+```
+```
+/User/Find?name=someonesName
 ```
 ###Success:
 ```
