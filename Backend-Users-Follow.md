@@ -1,0 +1,49 @@
+# Follow
+```
+/User/Follow
+```
+
+* If you are currently following the user, it'll automatically unfollow them.
+
+## Request Types
+**POST**
+
+## Parameters
+### Required: 
+```
+sessionToken = [string]
+index = [int]
+```
+
+##Response
+###Example
+```
+/User/Follow?sessionToken=abcdefg&index=5
+```
+
+###Success:
+```
+json {
+    "success": "Successfully followed user"
+}
+```
+###Failure/Error:
+```
+json {
+    "error": [error message]
+}
+```
+
+##Errors
+Possible errors include,
+```
+SessionToken does not exist
+```
+_No user with the provided *sessionToken* could be found_
+```
+Index does not exist
+```
+_No user with the provided *index* could be found_
+
+##Notes
+1/1/17: No notes.
