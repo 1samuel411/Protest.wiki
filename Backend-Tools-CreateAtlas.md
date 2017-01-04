@@ -22,9 +22,7 @@ _pictures contains an array of all the pictures to load_
 
 ###Success:
 ```
-json {
-    "success": "Successfully updated icon"
-}
+[IMAGE]
 ```
 ###Failure/Error:
 ```
@@ -36,13 +34,9 @@ json {
 ##Errors
 Possible errors include,
 ```
-SessionToken does not exist
+Maximum amount entered
 ```
-_No user with the provided *sessionToken* could be found_
-```
-Internal upload error
-```
-_The upload process failed. Please contact me._
+_More than 32 pictures entered_
 
 ##Notes
 1/1/17: No notes.
