@@ -16,7 +16,7 @@ profileIcon = [image]
 ##Response
 ###Example
 ```
-/User/SetIcon?sessionToken=0&profileIcon=[img]
+/User/SetIcon?sessionToken=abcdefg&profileIcon=[img]
 ```
 
 ###Success:
