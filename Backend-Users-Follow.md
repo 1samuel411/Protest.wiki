@@ -3,7 +3,7 @@
 /User/Follow
 ```
 
-* If you are currently following the user, it'll automatically unfollow them.
+If you are currently following the user, it'll automatically unfollow them.
 
 ## Request Types
 **POST**
