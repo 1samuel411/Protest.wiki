@@ -44,6 +44,10 @@ _No user with the provided *sessionToken* could be found_
 Index does not exist
 ```
 _No user with the provided *index* could be found_
+```
+Index could not be parsed
+```
+_index is not a number_
 
 ##Notes
 1/1/17: No notes.
