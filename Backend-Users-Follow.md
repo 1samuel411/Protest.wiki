@@ -28,6 +28,11 @@ json {
     "success": "Successfully followed user"
 }
 ```
+```
+json {
+    "success": "Successfully unfollowed user"
+}
+```
 ###Failure/Error:
 ```
 json {
