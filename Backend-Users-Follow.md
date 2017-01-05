@@ -14,6 +14,7 @@ If you are currently following the user, it'll automatically unfollow them.
 sessionToken = [string]
 index = [int]
 ```
+_index_ is the user you are going to follow
 
 ##Response
 ###Example
