@@ -49,6 +49,9 @@ _No user with the provided *index* could be found_
 Index could not be parsed
 ```
 _index is not a number_
+```
+Cannot follow yourself
+```
 
 ##Notes
 1/1/17: No notes.
