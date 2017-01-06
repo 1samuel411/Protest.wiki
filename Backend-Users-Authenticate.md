@@ -12,11 +12,11 @@
 sessionToken = [string]
 profilePicture = [string]
 name = [string]
-email = [string]
 platform = [string]
 ```
 ### Optional:
 ```
+email = [string]
 bio = [string]
 facebookUserToken = [string] (REQUIRED or googleUserToken)
 googleUserToken = [string] (REQUIRED or facebookUserToken)
