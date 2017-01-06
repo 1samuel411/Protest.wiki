@@ -13,6 +13,7 @@ sessionToken = [string]
 profilePicture = [string]
 name = [string]
 email = [string]
+platform = [string]
 ```
 ### Optional:
 ```
@@ -25,6 +26,7 @@ facebookUser = [string]
 _Please see the Authentication Wiki page for more information_
 * _Either facebookUserToken or googleUserToken MUST be provided to be used for future authentication._
 * _profilePicture is a string that contains a link to a 128x128 icon_
+* _Platform will contain the platform we are logging onto as_
 
 ##Response
 ###Example
