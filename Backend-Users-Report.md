@@ -35,6 +35,10 @@ json {
 ##Errors
 Possible errors include,
 ```
+Index could not be parsed into an int
+```
+_Index was not inputted correctly_
+```
 Index does not exist
 ```
 _No user with the provided *index* could be found_
