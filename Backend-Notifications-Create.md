@@ -1,6 +1,6 @@
-# Find User 
+# Notify User
 ```
-/User/Find
+/Notifications/Create
 ```
 
 ## Request Types
