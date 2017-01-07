@@ -2,5 +2,5 @@
 
 <details> 
   <summary>User</summary>
-   Create
+   * Create
 </details>
