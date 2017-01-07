@@ -1,0 +1,2 @@
+#Identification
+OneSignal identifies users using their index in the Users Table. Upon Authorization into the app we will send an update to OneSignal to update the tag with the key, _identification_, and the value will be the index. This key will then be used to send notifications to specific users from our backend. 
