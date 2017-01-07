@@ -22,7 +22,8 @@ reason = [string]
 ###Success:
 ```
 json {
-    "success": "Successfully reported user"
+    "success": "Successfully reported user",
+    "index": 1
 }
 ```
 ###Failure/Error:
