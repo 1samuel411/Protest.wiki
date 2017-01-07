@@ -35,7 +35,7 @@ json {
 ##Errors
 Possible errors include,
 ```
-Index could not be parsed into an int
+Index could not be parsed
 ```
 _Index was not inputted correctly_
 ```
