@@ -19,7 +19,7 @@ donationTarget [float]
 sessionToken = [string]
 ```
 * _sessionToken is used to authenticate the creation_
-* _pictures are used as 128x128
+* _pictures are used as 128x128_
 
 ##Response
 ###Example
