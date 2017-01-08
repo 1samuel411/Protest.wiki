@@ -72,7 +72,7 @@ Index does not exist
 ```
 _No user with the provided *index* could be found_
 ```
-Index could not be parsed into a string
+Index could not be parsed
 ```
 _*index* is not provided as an integer_
 ```
