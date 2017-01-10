@@ -13,13 +13,8 @@ index = [integer]
 OR
 sessionToken = [string]
 ```
-### Optional:
-```
-searchString = [string]
-```
 
 * _sessionToken is is used to find a user by their key and to make any POST requests. Data about their userTokens will not be hidden_
-* _searchString is used to return a list of users that match the input_
 
 ##Response
 ###Example
