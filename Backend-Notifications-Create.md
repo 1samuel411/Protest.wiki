@@ -11,6 +11,7 @@
 ```
 index = [integer]
 body = [string]
+type = [NotificationType ("Follow", "Protest")]
 ```
 * _index is is used to find a user by their id_
 * _body will be what this notification contains_
