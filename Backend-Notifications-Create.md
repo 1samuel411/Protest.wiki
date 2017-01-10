@@ -9,10 +9,12 @@
 ## Parameters
 ### Required: 
 ```
+fromIndex = [integer]
 index = [integer]
 body = [string]
 type = [NotificationType ("Follow", "Protest")]
 ```
+* _fromIndex is used to identify who sent the notification_
 * _index is is used to find a user by their id_
 * _body will be what this notification contains_
 
