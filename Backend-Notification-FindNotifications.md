@@ -28,7 +28,8 @@ json {
        "userIndex": 2,
        "targetIndex": 3,
        "text": "John is following Jane",
-       "type": "Follow"
+       "type": "Follow",
+       "picture": "http://picture.com/pic.png/"
      }]
 }
 ```
