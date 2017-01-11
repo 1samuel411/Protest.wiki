@@ -25,8 +25,9 @@ location = [string]
 ```
 json {
     "success": "Successfully got the coordinates",
-    "x": 13.2938,
-    "y": 3.2003
+    "address": "1600 Pennsylvania Ave NW, Washington, DC 20500"
+    "x": 38.898,
+    "y": 77.036
 }
 ```
 * _index contains the count_
