@@ -44,6 +44,9 @@ Possible errors include,
 ```
 Internal error
 ```
+```
+Invalid request
+```
 
 ##Notes
 12/29/16: No notes.
