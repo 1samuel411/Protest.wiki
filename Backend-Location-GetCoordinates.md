@@ -25,7 +25,7 @@ location = [string]
 ```
 json {
     "success": "Successfully got the coordinates",
-    "address": "1600 Pennsylvania Ave NW, Washington, DC 20500"
+    "address": "1600 Pennsylvania Ave NW, Washington, DC 20500, USA"
     "x": 38.898,
     "y": 77.036
 }
