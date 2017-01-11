@@ -13,13 +13,15 @@ sessionToken = [string]
 profilePicture = [string]
 name = [string]
 platform = [string]
+
+facebookUserToken = [string]
+OR
+googleUserToken = [string]
 ```
 ### Optional:
 ```
 email = [string]
 bio = [string]
-facebookUserToken = [string] (REQUIRED or googleUserToken)
-googleUserToken = [string] (REQUIRED or facebookUserToken)
 facebookUser = [string]
 ```
 * _sessionToken should be either Facebook's generated sessionToken or Google's_
