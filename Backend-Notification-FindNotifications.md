@@ -1,6 +1,6 @@
-# Get Notifications
+# Find Notifications
 ```
-/Notifications/GetNotifications
+/Notifications/FindNotifications
 ```
 
 ## Request Types
@@ -18,7 +18,7 @@ searchString = [string]
 ##Response
 ###Example
 ```
-/Notifications/GetNotifications?userIndexes=1,3,5&searchIndex=Jane
+/Notifications/FindNotifications?userIndexes=1,3,5&searchIndex=Jane
 ```
 ###Success:
 ```
