@@ -10,13 +10,15 @@
 ### Required: 
 ```
 userIndexes[] = [int]
+searchString = [string]
 ```
 * _userIndexes is the users we are following_
+* _searchString is used to search for notifications with the given text_
 
 ##Response
 ###Example
 ```
-/Notifications/GetNotifications?userIndexes=1,3,5
+/Notifications/GetNotifications?userIndexes=1,3,5&searchIndex=Jane
 ```
 ###Success:
 ```
