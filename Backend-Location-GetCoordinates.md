@@ -19,7 +19,7 @@ location = [string]
 ##Response
 ###Example
 ```
-/Location/GetCoords?location=UnitedStates
+/Location/GetCoords?location=WhiteHouse
 ```
 ###Success:
 ```
