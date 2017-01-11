@@ -16,7 +16,7 @@ index = [int array]
 ##Response
 ###Example
 ```
-/Notifications/FindNotifications?indexes=1,3,5&searchIndex=Jane
+/Notifications/FindNotificationCount?indexes=1,3,5&
 ```
 ###Success:
 ```
