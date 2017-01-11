@@ -46,7 +46,7 @@ Internal error
 ```
 Invalid request
 ```
-* _Invalid request will be returned if no location is inputted_
+* _Invalid request will be returned if no location is inputted or no location could be found_
 
 ##Notes
 12/29/16: No notes.
