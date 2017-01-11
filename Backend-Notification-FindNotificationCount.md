@@ -1,6 +1,6 @@
-# Find Notifications
+# Find Notifications Count
 ```
-/Notifications/FindNotifications
+/Notifications/FindNotificationCount
 ```
 
 ## Request Types
