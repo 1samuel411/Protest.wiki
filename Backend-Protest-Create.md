@@ -60,6 +60,9 @@ Donations target could not be parsed
 ```
 Coordinates could not be parsed
 ```
+```
+Session Token does not exist
+```
 
 ##Notes
 12/29/16: No notes.
