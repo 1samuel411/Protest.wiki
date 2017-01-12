@@ -10,23 +10,19 @@
 ### Required: 
 ```
 sessionToken = [string]
-```
-### Optional:
-```
+index = [int]
 protestPicture = [string]
 name = [string]
 description = [string]
 location = [string]
-IF LOCATION CHANGED
-(
 latitute = [float]
 longitude = [float]
-)
 date = [string]
 donationsEmail = [string]
 donationTarget = [string]
 ```
 * _sessionToken is used to authenticate the update_
+* _index is the index of the Protest we are going to update_
 * _pictures are used as 128x128_
 
 ##Response
