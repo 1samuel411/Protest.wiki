@@ -1,4 +1,4 @@
-# Create a Protest
+# Find a Protest
 ```
 /Protest/Find
 ```
@@ -73,6 +73,9 @@ Invalid request
 _Not enough data was provided or was named incorrectly_
 ```
 Protest does not exist
+```
+```
+Index could not be parsed
 ```
 
 ##Notes
