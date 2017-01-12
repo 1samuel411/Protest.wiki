@@ -27,6 +27,7 @@ json {
     "description":"Our description text",
     "location":"Address, State, Country",
     "date":"1.1.17.4.5.3",
+    "time":"1.1.5.4.5.3",
     "donationsEmail":"email@email.com",
     "donationCurrent":0,
     "donationTarget":14.95,
@@ -56,6 +57,7 @@ json {
     "active": true
 }
 ```
+_time is the time the Protest was created_
 _active is whether or not this Protest's time has been completed_
 
 ###Failure/Error:
