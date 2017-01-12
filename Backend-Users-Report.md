@@ -16,7 +16,7 @@ reason = [string]
 ##Response
 ###Example
 ```
-/User/SetIcon?index=2&reason=Rude
+/User/Report?index=2&reason=Rude
 ```
 
 ###Success:
