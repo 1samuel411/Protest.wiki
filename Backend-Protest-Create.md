@@ -57,6 +57,9 @@ _Not enough data was provided or was named incorrectly_
 ```
 Donations target could not be parsed
 ```
+```
+Coordinates could not be parsed
+```
 
 ##Notes
 12/29/16: No notes.
