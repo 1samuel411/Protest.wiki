@@ -26,7 +26,7 @@ date = [string]
 donationsEmail = [string]
 donationTarget = [string]
 ```
-* _sessionToken is used to authenticate the update
+* _sessionToken is used to authenticate the update_
 * _pictures are used as 128x128_
 
 ##Response
