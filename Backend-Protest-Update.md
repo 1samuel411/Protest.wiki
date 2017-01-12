@@ -53,6 +53,9 @@ Invalid request
 ```
 _Not enough data was provided or was named incorrectly_
 ```
+Index does not exist
+```
+```
 Donations target could not be parsed
 ```
 ```
