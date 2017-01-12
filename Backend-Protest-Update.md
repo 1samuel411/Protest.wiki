@@ -59,6 +59,9 @@ Donations target could not be parsed
 Coordinates could not be parsed
 ```
 ```
+Index could not be parsed
+```
+```
 Session Token does not exist
 ```
 
