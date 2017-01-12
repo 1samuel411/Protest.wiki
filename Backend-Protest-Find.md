@@ -56,7 +56,7 @@ json {
     "active": true
 }
 ```
-_index contains the new index of the protest_
+_active is whether or not this Protest's time has been completed_
 
 ###Failure/Error:
 ```
