@@ -57,15 +57,18 @@ Possible errors include,
 ```
 Index does not exist
 ```
-_No users with the provided *index* could be found_
+_No protests with the provided *index* could be found_
 ```
 Index could not be parsed into a string
 ```
 _*index* is not provided as an integer_
 ```
+Latitude or longitude could not be parsed
+```
+```
 Invalid request
 ```
-_No *index* or *sessionToken* input could be found_
+_No input could be found_
 
 ##Notes
 12/29/16: No notes.
