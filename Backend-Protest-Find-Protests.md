@@ -34,6 +34,7 @@ longitude = [int]
 json {
   "protests:" [
   {
+    "id":1
     "protestPicture":"http://picture.com/128x128.png/",
     "name":"our name",
     "location":"a location in the world",
