@@ -3,6 +3,8 @@
 /Protest/FindProtests
 ```
 
+* Max of 500 are retrieved
+
 ## Request Types
 **GET** | **POST**
 
@@ -17,6 +19,7 @@ latitude = [int]
 AND
 longitude = [int]
 ```
+* Name is used to search through Protests. It will also check against locations when retrieving data.
 
 ##Response
 ###Example
