@@ -20,7 +20,7 @@ _sessionToken_ is used to authenticate the request
 ##Response
 ###Example
 ```
-/Protest/Like?sessionToken=abcdefg&index=5
+/Protest/Going?sessionToken=abcdefg&index=5
 ```
 
 ###Success:
