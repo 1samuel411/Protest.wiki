@@ -10,7 +10,7 @@
 ### Required: 
 ```
 index = [int array]
-protestsIndex = [int array]
+protestIndex = [int array]
 searchString = [string]
 ```
 * _protestIndex is the protests we are interested in. Separated by commas_
