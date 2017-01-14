@@ -10,15 +10,17 @@
 ### Required: 
 ```
 index = [int array]
+protestsIndex = [int array]
 searchString = [string]
 ```
-* _index is the users we are following. Seperated by commas_
+* _protestIndex is the protests we are interested in. Separated by commas_
+* _index is the users we are following. Separated by commas_
 * _searchString is used to search for notifications with the given text_
 
 ##Response
 ###Example
 ```
-/Notifications/FindNotifications?indexes=1,3,5&searchIndex=Jane
+/Notifications/FindNotifications?indexes=1,3,5&protestIndex=12,4&searchIndex=Jane
 ```
 ###Success:
 ```
