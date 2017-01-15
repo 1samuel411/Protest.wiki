@@ -24,7 +24,7 @@ _sessionToken_ is used to authenticate the send.
 ###Success:
 ```
 json {
-    "success": "Successfully updated icon"
+    "success": "Successfully uploaded icon"
     "url": "http://storage.com/128x128.png"
 }
 ```
