@@ -1,6 +1,6 @@
 # Set Icon
 ```
-/User/SetIcon
+/Tools/SetIcon
 ```
 
 ## Request Types
@@ -12,17 +12,19 @@
 sessionToken = [string]
 profileIcon = [image]
 ```
+_sessionToken_ is used to authenticate the send.
 
 ##Response
 ###Example
 ```
-/User/SetIcon?sessionToken=abcdefg&profileIcon=[img]
+/Tools/SetIcon?sessionToken=abcdefg&profileIcon=[img]
 ```
 
 ###Success:
 ```
 json {
     "success": "Successfully updated icon"
+    "url": "http://storage.com/128x128.png"
 }
 ```
 ###Failure/Error:
@@ -44,4 +46,4 @@ Internal upload error
 _The upload process failed. Please contact me._
 
 ##Notes
-1/1/17: No notes.
+1/14/17: No notes.
