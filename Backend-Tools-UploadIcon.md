@@ -1,7 +1,8 @@
-# Set Icon
+# Upload Icon
 ```
-/Tools/SetIcon
+/Tools/UploadIcon
 ```
+Upload an image to our data storage.
 
 ## Request Types
 **POST**
@@ -17,7 +18,7 @@ _sessionToken_ is used to authenticate the send.
 ##Response
 ###Example
 ```
-/Tools/SetIcon?sessionToken=abcdefg&profileIcon=[img]
+/Tools/UploadIcon?sessionToken=abcdefg&profileIcon=[img]
 ```
 
 ###Success:
