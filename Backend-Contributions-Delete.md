@@ -1,4 +1,4 @@
-# Deletes a contribution
+# Deletes a Contribution
 ```
 /Contributions/Delete
 ```
