@@ -1,4 +1,4 @@
-# Create a contribution
+# Adds a contribution
 ```
 /Contributions/Add
 ```
@@ -19,14 +19,13 @@ _sessionToken_ is used to authenticate the creation.
 ##Response
 ###Example
 ```
-/Contributions/Create?name=tables&amountNeeded=5&protest=17&sessionToken=abcdef
+/Contributions/Add?index=1&sessionToken=abcd
 ```
 
 ###Success:
 ```
 json {
-    "success": "Successfully created contribution"
-    "index": 1
+    "success": "Successfully contributed"
 }
 ```
 ###Failure/Error:
