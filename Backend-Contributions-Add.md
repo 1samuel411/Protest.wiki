@@ -1,4 +1,4 @@
-# Adds a contribution
+# Adds a Contribution
 ```
 /Contributions/Add
 ```
