@@ -10,7 +10,7 @@
 ### Required: 
 ```
 name = [string]
-amountNeeded = [string]
+amountNeeded = [int]
 protest = [int]
 sessionToken = [string]
 ```
