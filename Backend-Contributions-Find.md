@@ -44,10 +44,6 @@ json {
 ##Errors
 Possible errors include,
 ```
-SessionToken does not exist
-```
-_No user with the provided *sessionToken* could be found_
-```
 Invalid request
 ```
 _Data is missing from the request or is not formatted correctly_
