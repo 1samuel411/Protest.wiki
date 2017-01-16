@@ -1,4 +1,4 @@
-# Finds contributions
+# Finds Contributions
 ```
 /Contributions/Find
 ```
