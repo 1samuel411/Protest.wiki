@@ -15,7 +15,7 @@ index = [int[]]
 ##Response
 ###Example
 ```
-/Contributions/Add?index=1,2,3
+/Contributions/Find?index=1,2,3
 ```
 
 ###Success:
