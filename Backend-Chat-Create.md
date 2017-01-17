@@ -24,7 +24,7 @@ _sessionToken_ is used to validate the request.
 ###Success:
 ```
 json {
-    "success":"Successfully created the chat"
+    "success":"Successfully sent message"
 }
 ```
 ###Failure/Error:
