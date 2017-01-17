@@ -1,0 +1,1 @@
+Dates are parsed and unparsed as strings due to the original plan of using AWS Relational Databases which would not have supported DateTimes. 
