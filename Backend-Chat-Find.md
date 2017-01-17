@@ -3,6 +3,8 @@
 /Chat/Find
 ```
 
+* Returns only the top 100 most recent chats.
+
 ## Request Types
 **POST** | **GET**
 
