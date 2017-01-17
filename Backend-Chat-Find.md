@@ -25,6 +25,7 @@ protest = int
 json {
     "chats" [
     {
+        "id":1,
         "user":2,
         "picture":"http://website.com/128x128.png",
         "body":"hello!",
