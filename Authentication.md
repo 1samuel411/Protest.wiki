@@ -1,21 +1,21 @@
-#Authentication
+# Authentication
 
-##Vocabulary
+## Vocabulary
 * _sessionToken is used for authentication and is always changed upon login_
 * _facebookUserToken is an id that is static and unique from facebook_
 * _googleUserToken similar to the facebookUserToken however this is a userId given to us from google_
 
-##How it works
-###SessionToken
+## How it works
+### SessionToken
 Upon logging in a _sessionToken_ is generated from either Facebook or Google. This is a key that changes upon login as well and has an expiration date with it. In the case of Facebook it is usually 60 days, meaning if the user doesn't log in within 60 days the _sessionToken_ will then become invalid.
 
 The _sessionToken_ is used to validate the user and is checked against Facebook or Google's server.
 
-###FacebookUserToken
+### FacebookUserToken
 The _facebookUserToken_ is used along side with the _sessionToken_ to authenticate the user. Using their API we can check if the _sessionToken_ matches with the _facebookUserToken_ (user id) for our application.
 
-###GoogleUserToken
+### GoogleUserToken
 _Google is currently still WIP and I have to still do more research to understand how they work but I'm assuming it is similar, if not the same, as Facebook's_
 
-##What if a User manages to get the User ID (_facebookUserToken_ or _facebookUserToken_) for a specific user, could they then act as that user?
+## What if a User manages to get the User ID (_facebookUserToken_ or _facebookUserToken_) for a specific user, could they then act as that user?
 No, the _sessionToken_ will be used for authentication and it changes upon login as well. 
