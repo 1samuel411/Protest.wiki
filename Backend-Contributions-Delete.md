@@ -16,26 +16,26 @@ sessionToken = [string]
 ```
 _sessionToken_ is used to authenticate the deletion.
 
-##Response
-###Example
+## Response
+### Example
 ```
 /Contributions/Delete?index=1&sessionToken=abcd
 ```
 
-###Success:
+### Success:
 ```
 json {
     "success": "Successfully deleted"
 }
 ```
-###Failure/Error:
+### Failure/Error:
 ```
 json {
     "error": [error message]
 }
 ```
 
-##Errors
+## Errors
 Possible errors include,
 ```
 SessionToken does not exist
@@ -46,5 +46,5 @@ Invalid request
 ```
 _Data is missing from the request or is not formatted correctly_
 
-##Notes
+## Notes
 1/14/17: No notes.
