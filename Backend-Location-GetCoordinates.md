@@ -16,12 +16,12 @@ location = [string]
 ```
 * _location is the location of the location to get_
 
-##Response
-###Example
+## Response
+### Example
 ```
 /Location/GetCoords?location=WhiteHouse
 ```
-###Success:
+### Success:
 ```
 json {
     "success": "Successfully got the coordinates",
@@ -31,14 +31,14 @@ json {
 }
 ```
 * _index contains the count_
-###Failure/Error:
+### Failure/Error:
 ```
 json {
     "error": [error message]
 }
 ```
 
-##Errors
+## Errors
 Possible errors include,
 ```
 Internal error
@@ -48,5 +48,5 @@ Invalid request
 ```
 * _Invalid request will be returned if no location is inputted or no location could be found_
 
-##Notes
+## Notes
 12/29/16: No notes.
