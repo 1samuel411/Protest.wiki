@@ -12,13 +12,13 @@
 index = [int[]]
 ```
 
-##Response
-###Example
+## Response
+### Example
 ```
 /Contributions/Find?index=1,2,3
 ```
 
-###Success:
+### Success:
 ```
 json {
     "contributions" [
@@ -34,19 +34,19 @@ json {
     } ]
 }
 ```
-###Failure/Error:
+### Failure/Error:
 ```
 json {
     "error": [error message]
 }
 ```
 
-##Errors
+## Errors
 Possible errors include,
 ```
 Invalid request
 ```
 _Data is missing from the request or is not formatted correctly_
 
-##Notes
+## Notes
 1/14/17: No notes.
