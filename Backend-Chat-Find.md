@@ -14,13 +14,13 @@
 protest = int
 ```
 
-##Response
-###Example
+## Response
+### Example
 ```
 /Chat/Find?protest=17
 ```
 
-###Success:
+### Success:
 ```
 json {
     "chats" [
@@ -37,19 +37,19 @@ json {
     } ]
 }
 ```
-###Failure/Error:
+### Failure/Error:
 ```
 json {
     "error": [error message]
 }
 ```
 
-##Errors
+## Errors
 Possible errors include,
 ```
 Invalid request
 ```
 _Data is missing from the request or is not formatted correctly_
 
-##Notes
+## Notes
 1/14/17: No notes.
