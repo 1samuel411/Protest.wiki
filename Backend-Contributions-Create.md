@@ -16,27 +16,27 @@ sessionToken = [string]
 ```
 _sessionToken_ is used to authenticate the creation.
 
-##Response
-###Example
+## Response
+### Example
 ```
 /Contributions/Create?name=tables&amountNeeded=5&protest=17&sessionToken=abcdef
 ```
 
-###Success:
+### Success:
 ```
 json {
     "success": "Successfully created contribution"
     "index": 1
 }
 ```
-###Failure/Error:
+### Failure/Error:
 ```
 json {
     "error": [error message]
 }
 ```
 
-##Errors
+## Errors
 Possible errors include,
 ```
 SessionToken does not exist
@@ -47,5 +47,5 @@ Invalid request
 ```
 _Data is missing from the request or is not formatted correctly_
 
-##Notes
+## Notes
 1/14/17: No notes.
