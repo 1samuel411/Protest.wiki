@@ -22,7 +22,7 @@ searchString = [string]
 ```
 /Notifications/FindNotifications?indexes=1,3,5&protestIndex=12,4&searchIndex=Jane
 ```
-###Success:
+### Success:
 ```
 json {
     "notifications" [{
@@ -35,14 +35,14 @@ json {
      }]
 }
 ```
-###Failure/Error:
+### Failure/Error:
 ```
 json {
     "error": [error message]
 }
 ```
 
-##Errors
+## Errors
 Possible errors include,
 ```
 Internal error
@@ -51,5 +51,5 @@ Internal error
 Invalid request
 ```
 
-##Notes
+## Notes
 12/29/16: No notes.
