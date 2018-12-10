@@ -16,15 +16,15 @@ sessionToken = [string]
 
 * _sessionToken is is used to find a user by their key and to make any POST requests. Data about their userTokens will not be hidden_
 
-##Response
-###Example
+## Response
+### Example
 ```
 /User/Find?index=0
 ```
 ```
 /User/Find?sessionToken=abcdefg
 ```
-###Success:
+### Success:
 ```
 json {
     "index": 0,
@@ -59,14 +59,14 @@ json {
     "notifyFollowing": true
 }
 ```
-###Failure/Error:
+### Failure/Error:
 ```
 json {
     "error": [error message]
 }
 ```
 
-##Errors
+## Errors
 Possible errors include,
 ```
 Index does not exist
@@ -85,5 +85,5 @@ Invalid request
 ```
 _No *index* or *sessionToken* input could be found_
 
-##Notes
+## Notes
 12/29/16: No notes.
